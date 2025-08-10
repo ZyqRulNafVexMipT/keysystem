@@ -51,7 +51,7 @@ ScriptTab:AddButton({
 })
 
 ScriptTab:AddButton({
-    Name = "Run Script 2",
+    Name = "99 Night In Forest",
     Callback = function()
         if isKeyValid then
             loadstring(game:HttpGet("https://raw.githubusercontent.com/ZyqRulNafVexMipT/99-night/main/night.lua"))()
